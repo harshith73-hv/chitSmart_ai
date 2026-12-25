@@ -1,0 +1,12 @@
+node_modules/
+.phase81-tools/
+before.json
+private/
+*.pcm
+*.f32
+*.bin
+*.onnx
+*.wav
+*.pyc
+router.cjs
+*.log

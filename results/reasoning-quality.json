@@ -1,0 +1,29 @@
+{
+  "B": {
+    "entities": 4,
+    "context": true,
+    "relevance": 7,
+    "clarification": 7,
+    "readTasks": null
+  },
+  "C": {
+    "entities": 0,
+    "context": false,
+    "relevance": 3,
+    "clarification": 2,
+    "readTasks": [
+      true,
+      false
+    ]
+  },
+  "BWithReads": {
+    "entities": 4,
+    "context": true,
+    "relevance": 8,
+    "clarification": 7,
+    "readTasks": [
+      true,
+      true
+    ]
+  }
+}

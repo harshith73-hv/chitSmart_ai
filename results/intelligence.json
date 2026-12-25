@@ -1,0 +1,150 @@
+{
+  "panels": {
+    "synthetic40": {
+      "scores": {
+        "hybrid": 32,
+        "candidate": 33,
+        "e5": 25,
+        "character": 19,
+        "dictionary": 18
+      },
+      "byLanguage": {
+        "unclassified": {
+          "hybrid": 32,
+          "candidate": 33,
+          "e5": 25,
+          "character": 19,
+          "dictionary": 18
+        }
+      },
+      "lexicalChanges": [
+        {
+          "text": "time aipoyina bakilu",
+          "intent": "overdue_installments",
+          "language": "unclassified",
+          "e5": "overdue_installments",
+          "hybrid": "reminder_settings",
+          "candidate": "reminder_settings",
+          "character": "reminder_settings",
+          "dictionary": null
+        },
+        {
+          "text": "take me to group listings",
+          "intent": "navigate_chit_groups",
+          "language": "unclassified",
+          "e5": "navigate_chit_groups",
+          "hybrid": "navigate_chit_groups",
+          "candidate": "navigate_chit_groups",
+          "character": null,
+          "dictionary": "navigate_chit_groups"
+        },
+        {
+          "text": "kattani vallaki message rayi",
+          "intent": "targeted_reminders",
+          "language": "unclassified",
+          "e5": "member_statement_lookup",
+          "hybrid": "targeted_reminders",
+          "candidate": "targeted_reminders",
+          "character": "targeted_reminders",
+          "dictionary": null
+        },
+        {
+          "text": "log cash receipt 350 from Ravi",
+          "intent": "payment_preview",
+          "language": "unclassified",
+          "e5": "payment_preview",
+          "hybrid": "payment_preview",
+          "candidate": "payment_preview",
+          "character": "payment_preview",
+          "dictionary": "open_payment_history"
+        }
+      ],
+      "abstentions": [
+        7,
+        8
+      ]
+    },
+    "regression160": {
+      "scores": {
+        "hybrid": 120,
+        "candidate": 121,
+        "e5": 103,
+        "character": 63,
+        "dictionary": 62
+      },
+      "byLanguage": {
+        "English": {
+          "hybrid": 33,
+          "candidate": 34,
+          "e5": 33,
+          "character": 9,
+          "dictionary": 11
+        },
+        "Romanized": {
+          "hybrid": 24,
+          "candidate": 24,
+          "e5": 7,
+          "character": 13,
+          "dictionary": 14
+        },
+        "Telugu": {
+          "hybrid": 28,
+          "candidate": 28,
+          "e5": 28,
+          "character": 18,
+          "dictionary": 17
+        },
+        "mixed": {
+          "hybrid": 35,
+          "candidate": 35,
+          "e5": 35,
+          "character": 23,
+          "dictionary": 20
+        }
+      }
+    },
+    "exposed16": {
+      "scores": {
+        "hybrid": 12,
+        "candidate": 16,
+        "e5": 11,
+        "character": 4,
+        "dictionary": 5
+      },
+      "byLanguage": {
+        "English": {
+          "hybrid": 4,
+          "candidate": 4,
+          "e5": 4,
+          "character": 1,
+          "dictionary": 1
+        },
+        "Romanized": {
+          "hybrid": 2,
+          "candidate": 4,
+          "e5": 1,
+          "character": 1,
+          "dictionary": 1
+        },
+        "Telugu": {
+          "hybrid": 3,
+          "candidate": 4,
+          "e5": 3,
+          "character": 2,
+          "dictionary": 2
+        },
+        "Mixed": {
+          "hybrid": 3,
+          "candidate": 4,
+          "e5": 3,
+          "character": 0,
+          "dictionary": 1
+        }
+      }
+    }
+  },
+  "entityHits": 7,
+  "payments": 7,
+  "independent": null,
+  "promoted": false
+}

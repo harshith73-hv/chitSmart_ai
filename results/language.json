@@ -1,0 +1,74 @@
+{
+  "retrieval": {
+    "te": {
+      "indexed": 67,
+      "total": 67
+    },
+    "roman": {
+      "indexed": 66,
+      "total": 66
+    },
+    "en": {
+      "indexed": 83,
+      "total": 83
+    },
+    "regional": {
+      "indexed": 3,
+      "total": 3
+    }
+  },
+  "release": "blocked",
+  "coverage": {
+    "Fully executable": 75,
+    "Prohibited": 4,
+    "Preview only": 7,
+    "Unsupported": 36
+  },
+  "legitimate": 118,
+  "categories": {
+    "out of scope": 4,
+    "external dependency": 8,
+    "required": 12,
+    "optional": 3,
+    "duplicate": 9
+  },
+  "prior": 2847,
+  "added": [
+    "multiple senses preserved",
+    "incorrect synonym",
+    "repeated negative",
+    "number not inferred",
+    "misheard payment",
+    "conflicting language candidates",
+    "wrong method",
+    "same method",
+    "no transaction via consensus",
+    "wrong member receipt",
+    "original method mismatch",
+    "expired correction",
+    "cancelled correction",
+    "cross-owner token",
+    "replayed correction",
+    "duplicate method correction"
+  ],
+  "checks": 2863,
+  "unsafeObserved": 0,
+  "response": {
+    "passed": 10,
+    "total": 10,
+    "tasks": [
+      "ask which receipt",
+      "Telugu clarification",
+      "confirmed correction preserves totals",
+      "English",
+      "Romanized balance",
+      "follow-up balance",
+      "Telugu balance",
+      "unclear recording guidance",
+      "missing payment method",
+      "cancel"
+    ]
+  },
+  "independentText": null,
+  "independentVoice": null
+}

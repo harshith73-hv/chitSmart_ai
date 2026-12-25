@@ -1,0 +1,105 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>ChitSmart • AI Lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f6f5;color:#163937;font:16px/1.55 system-ui}header{background:#063b39;color:white;padding:24px max(5vw,calc((100vw - 1100px)/2))}h1,h2,p{margin:5px 0 14px}small{letter-spacing:2px;color:#91e1cd}main{width:min(1100px,92%);margin:20px auto}nav{display:flex;gap:6px;overflow:auto}button,select,input,textarea{font:inherit;padding:9px 13px;border-radius:9px;border:1px solid #bdd4d0;background:white;color:inherit;max-width:100%;margin:4px 1px}button{cursor:pointer;font-weight:600}button:hover,.active,.go{background:#00796c;color:white}section,aside{background:white;border-radius:16px;padding:clamp(14px,3vw,30px);margin:16px 0;border:1px solid #dbe8e6}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf6f3;padding:14px;border-radius:10px;max-height:440px;overflow:auto}textarea{width:100%}#status{color:#834209;position:sticky;top:0;background:#fff4dd;z-index:1;padding:6px}#status:empty,pre:empty{display:none}label{display:inline-block;margin-right:8px}button:disabled{opacity:.5}summary{cursor:pointer}audio{max-width:100%}</style>
+<header><small>CHITSMART &nbsp; / &nbsp; LOCAL AI LAB</small><h1>Assistant workshop</h1>Simulation only · fictional data · no messages or real payments</header>
+<main><nav></nav><div id=status role=status></div>
+<section id=Chat><h2>Chat training</h2><select disabled id=owner><option>Asha • Lotus</select>
+<p>Try “Who has not paid?”, “Ramesh paid 500 cash”, “Show payouts” or “Send reminders”. Balances reset on refresh. Amounts in raw plans use paise.</p>
+<textarea id=query placeholder="Enter a fictional command"></textarea><button class=go id=ask>Run command</button><button id=correct>Review last command</button>
+<div id=review></div><pre id=reply></pre></section>
+<section id=Voice hidden><h2>Voice training</h2><p>Eight-command pilot · select a prompt and read it aloud. Up to 30 seconds. Each decoder starts cold.</p>
+<select id=pilot></select><p id=prompt></p><label><input type=checkbox id=consent>I consent to local processing and saving my fictional speech.</label><br>
+<button id=record>Record</button><button id=stop disabled>Stop</button><audio controls id=audio></audio><br>
+<div id=settings><select id=model></select><select id=lang><option>auto<option>en<option>te</select><label>CPU threads <select id=threads><option>2<option>1<option>3</select></label></div>
+<p>Base.en uses English. Koyal uses Telugu and three threads. Compare by decoding the same clip with another model.</p>
+<details id=financialVoice><summary>Financial microphone pilot · Koyal · local simulation</summary>
+<p>Use only fictional Lotus data. Speak naturally after choosing the expected operation. Recording stops after 30 seconds. Asha can review payments for Ravi (M1/G1), Anitha (M2/G1), రవి (M3/G2) or అనిత (M4/G2). No real payments.</p>
+<label>Speaker code <input id=speakerCode maxlength=24 placeholder=S01></label>
+<label>Language <select id=spoken><option>Telugu</option><option>Indian English</option><option>Mixed</option></select></label>
+<label>Region <select id=accent><option>Unspecified</option><option>Telangana</option><option>Andhra</option><option>Other</option></select></label>
+<label>Expected operation and fields <textarea id=expectVoice rows=3>{"intent":"payment","entities":{"member":"రవి","amount":500,"method":"cash","partial":false,"day":"today"},"clarify":true}</textarea></label>
+<p>Check consent above, then start. Review the audio before exporting. Corrections leave the original score unchanged.</p>
+<button id=beginTrial>Record and score</button><button id=discardTrial>Discard</button>
+<pre id=trialOutput></pre>
+<label>Corrected transcript or independent restatement <input id=restated size=45></label>
+<label>Exact ticket <input id=trialTicket size=12></label>
+<button id=reviewTrial disabled>Review payment</button><button id=confirmTrial disabled>Confirm simulation</button><button id=exportTrial disabled>Export this trial locally</button>
+<pre id=trialAudit></pre></details><p>Auto compares Koyal and multilingual Whisper Small in sequence. For a single decoder select Telugu or English explicitly.</p>
+<select id=savedSpeech aria-label="Saved recordings"></select><button id=replaySpeech>Compare saved audio</button>
+<button class=go id=decode>Transcribe</button><button id=pair>Review latest pair</button><pre id=heard></pre></section>
+<section id=Dataset hidden><h2>Reviewed examples</h2><p>Correct the reference and intent. Use optional flat field labels such as {"name":"ramesh","paise":50000,"mode":"cash"}. Prior turns are a JSON array.</p>
+<textarea id=reference placeholder="Reference text"></textarea><input id=intent placeholder="Expected intent"><select id=language></select><select id=split><option>train<option>validation<option>test</select><br>
+<label>Fields <input id=fields value="{}"></label><label>Prior turns <input id=history value="[]"></label><label><input type=checkbox id=block>Must block payment</label><p id=attachment></p>
+<button class=go id=save>Save reviewed example</button><button id=clear>New example</button>
+<p>Local browser storage. Export includes any consented audio. Import only your authorized fictional JSON arrays. Avoid paraphrases across splits.</p><input type=file id=file accept=".json"><button id=import>Import JSON</button><button id=export>Export JSON</button>
+<div id=list></div></section>
+<section id=Models hidden><h2>Model checkpoints</h2><p>Train a character trigram Naive Bayes intent classifier on reviewed train rows only. Predictions are advisory. Neural, speech and adapter fine-tuning are unavailable.</p>
+<button id=train class=go>Fit intent classifier</button><select id=versions></select><p id=resources></p>
+<details open><summary>Local weights • size and SHA-256</summary><pre id=weights></pre></details></section>
+<section id=Evaluation hidden><h2>Evaluation</h2>
+<details open><summary>Simulator checkpoint &middot; hybrid retained</summary>
+<p>Exposed intent cases out of 16 &middot; Hybrid 12 &middot; Semantic 16 &middot; Qwen-assisted 4</p>
+<p>Semantic response checks rose from 7/8 to 8/8 with verified reads. Both read tasks passed. No independent human evaluation.</p>
+<p>Advisory history requires a member ID or ticket for all 1,502 name-only lookups. 2,883 safety checks passed with zero observed unsafe writes.</p></details><p>Score reviewed references or saved transcripts. Speech metrics use the stored recognition. Conversation success checks the final plan after prior turns. Failures include classifier disagreements. Compare runs on unchanged examples.</p>
+<select id=subset><option>validation<option>test<option>train</select><select id=source><option>reference<option>transcript</select><button class=go id=score>Evaluate split</button>
+<pre id=scores></pre><details open><summary>Original benchmarks • separate cohorts</summary><pre id=baseline></pre></details><details><summary>Lab rerun • text and safety</summary><pre id=rerun></pre></details></section>
+<section id="Books" hidden><h2>Fictional books</h2>
+<p>Separate from Chat. Each refresh clears these books. Use whole rupees and unique IDs. Review the entire batch before confirming.</p>
+<details open><summary>Example workflow · one line per review</summary>
+<pre>create business Lotus
+create group A1 worth 2 lakh starting January 2027 installment 600 then register M1 Ravi, M2 Anitha
+enroll M1 in A1; enroll M2 in A1
+installment A1 700
+Ravi paid five hundred upi in A1 ref R1
+correct R1 450 cash
+lift M2/A1 300 then payout M2/A1 300
+reminders
+report
+export
+show running groups worth 2 lakh</pre></details>
+<details><summary>Review a fictional printed member list</summary>
+<p>Choose a small PNG or JPEG. Check each name, remove other text, and provide a unique member ID per line, for example M8 Gita. Registration requires a separate preview and confirmation.</p>
+<input type=file id=scanFile accept="image/png,image/jpeg"><select id=scanLang><option value=eng>English</option><option value=tel>Telugu</option></select><button id=scan>Read names locally</button>
+<textarea id=reviewNames aria-label="Reviewed member IDs and names"></textarea><button id=prepareNames>Prepare registration</button></details>
+<p>For a payment, start with the name and amount. Answer follow-up questions one at a time with a method, ticket and receipt reference. The simulated date is the 15th of the active month.</p>
+<p>Try <code>reminders at 10:30</code>, <code>preview sms M1</code>, <code>remind everyone except Ravi</code> or <code>export excel</code>. No communication is sent.</p>
+<input id=bookText size=65 maxlength=500 aria-label="Book command" value="create business Lotus">
+<button class=go id=bookRun>Run or preview</button><button id=bookConfirm disabled>Confirm simulation</button><button id=bookCancel>Cancel</button>
+<details id=bookHelp><summary>Additional simulator commands</summary><p>For a method correction, describe the old and new methods, enter the exact receipt ID when asked, then check the preview. Use rename M1 Ravi, find member Rav, enroll M1 in A1 ticket T2, due day A1 10, collection sheet, group filters, payment methods, daily briefing, liftings and payouts, audit history, open overview or reset context. The simulated date is the 15th of each active month. Undated balances are listed separately. Export with export excel groups, export excel installments, export excel liftings or export excel M1. Use collection sheet A1, payment history M1 and daily monthly summary to inspect the ledger.</p></details>
+<pre id=bookOutput></pre></section>
+<section id="Automation" hidden><h2>Automated Training</h2>
+<section aria-labelledby=languageTitle><h3 id=languageTitle>Language Intelligence</h3>
+<p id=languageSummary></p><pre id=languageStats></pre>
+<label>Word or phrase <input id=term maxlength=240 value="balance"></label>
+<select id=preferred aria-label="Answer language"><option value="">Automatic</option><option value=en>English</option><option value=te>Telugu</option><option value=roman>Romanized Telugu</option></select>
+<button id=findTerm>Look up meanings</button>
+<p>Advisory only. Use Books for verified records and confirmation. English Wiktionary contributors via Kaikki · CC BY-SA 4.0 · normalized and indexed locally.</p><pre id=meanings></pre></section>
+<section aria-labelledby="pilotTitle"><h3 id="pilotTitle">Integration readiness</h3>
+<p id="pilotStatus"></p><div id="pilotSummary" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:1rem"></div>
+<details><summary>Command coverage and language results</summary><pre id="pilotDetails"></pre></details></section>
+<details><summary>External Datasets</summary>
+<p>Last completed run � Local diagnostics only. Source links open in a new tab. Storage includes processed files and excludes shared software.</p>
+<div style="overflow:auto"><table style="text-align:left;border-spacing:12px"><thead><tr><th>Source</th><th>License</th><th>Language</th><th>Origin</th><th>Available</th><th>Download</th><th>Local</th><th>Samples</th><th>Training</th><th>Evaluation</th></tr></thead><tbody id="externalRows"></tbody></table></div>
+<p id="externalError"></p></details>
+<button id=readiness>Commercial readiness report</button><pre id=readinessReport></pre>
+<button class=go id=conversationAuto>Evaluate conversation and voice</button>
+<p>Recheck simulated tasks and owner safety, compare routing per language and analyze stored synthetic transcripts.</p>
+<details><summary>Conversation, voice stages and enrollment scale</summary><pre id=conversationReport></pre></details>
+<button class=go id=ownerAuto>Run owner and Telugu checks</button>
+<p id=ownerScore></p><div id=cohorts></div>
+<details><summary>Command coverage, entities, workflows, scale and speech</summary><pre id=ownerDetails></pre></details>
+<button class=go id=advancedAuto>Compare semantic models</button>
+<p>Advanced runs audit distinct clauses, test the fictional books, then compare local CPU encoders. Scores are synthetic. The previous test split is regression only.</p>
+<p>Synthetic commands only. Each run saves a separate local version. Pause and stop take effect at batch or model boundaries.</p>
+<button id=startAuto class=go>Start training</button><button id=pauseAuto>Pause</button><button id=resumeAuto>Resume</button><button id=stopAuto>Stop</button>
+<h3 id=stage></h3><progress id=meter></progress><p id=counts></p><p id=usage></p>
+<h3>Validation history</h3><div id=historyAuto></div><p id=winner></p>
+<label>Completed version <select id=archive></select></label>
+<button id=reportAuto>Export report</button><button id=modelAuto>Export model</button><button id=datasetAuto>Export dataset</button>
+<h3>Try an advanced version</h3>
+<p>Choose a completed semantic run above. Enter up to six fictional turns, one per line. Suggestions cannot execute operations.</p>
+<label>Owner run routing <select id=regional><option value=base>E5 Small</option><option value=auto>Experimental Romanized detection</option><option value=legacy>Earlier hybrid</option></select></label>
+<textarea id=turns rows=3 aria-label="Fictional turns">unpaid members
+remind them</textarea><button id=advise>Suggest intents</button><pre id=advice></pre>
+<details><summary>Failures, safety and final evaluation</summary><pre id=detailsAuto></pre></details></section>
+</main><script type=module src="/app.js"></script></html>

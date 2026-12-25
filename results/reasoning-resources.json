@@ -1,0 +1,22 @@
+{
+  "resources": {
+    "calls": 24,
+    "peakMB": 1075,
+    "totalMs": 36985,
+    "tokens": 253
+  },
+  "sharedReads": {
+    "A": {
+      "pending": true,
+      "history": true
+    },
+    "B": {
+      "pending": true,
+      "history": true
+    },
+    "C": {
+      "pending": true,
+      "history": false
+    }
+  }
+}

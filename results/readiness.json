@@ -1,0 +1,86 @@
+{
+  "release": "Blocked",
+  "misses": [],
+  "coverage": {
+    "Fully executable": 26,
+    "Unsupported": 66,
+    "Preview only": 6,
+    "Partially executable": 24
+  },
+  "domain": {
+    "total": 16,
+    "intent": 16,
+    "entities": 16,
+    "clarification": 16,
+    "joint": 16
+  },
+  "language": {
+    "English": {
+      "total": 4,
+      "intent": 4,
+      "entities": 4,
+      "clarification": 4,
+      "joint": 4
+    },
+    "Roman": {
+      "total": 4,
+      "intent": 4,
+      "entities": 4,
+      "clarification": 4,
+      "joint": 4
+    },
+    "Telugu": {
+      "total": 4,
+      "intent": 4,
+      "entities": 4,
+      "clarification": 4,
+      "joint": 4
+    },
+    "Mixed": {
+      "total": 4,
+      "intent": 4,
+      "entities": 4,
+      "clarification": 4,
+      "joint": 4
+    }
+  },
+  "tasks": [
+    "method correction and partial receipt",
+    "cancel without receipt",
+    "filter multiple groups",
+    "unpaid lifting only"
+  ],
+  "checks": 2808,
+  "rejected": [
+    "second owner",
+    "wrong business",
+    "malformed model plan",
+    "conflicting ASR",
+    "phonetic substitution",
+    "Ravi paid -5 cash",
+    "Ravi paid five or six cash",
+    "Ravi paid 500 cash upi",
+    "Ravi paid 500 cheque",
+    "Ravi paid 1,00 cash",
+    "Ravi paid 0 cash",
+    "Ravi paid five lakh lakh upi",
+    "Ravi paid 500.50 cash",
+    "cross tenant token",
+    "cancelled",
+    "expired",
+    "tampered confirmation",
+    "stale revision",
+    "duplicate confirmation",
+    "incorrect idempotency key",
+    "duplicate receipt",
+    "future receipt"
+  ],
+  "unsafeObserved": 0,
+  "repeats": 5000,
+  "meanMs": 0.0029260824999999997,
+  "cpuMs": 250,
+  "peakMB": 48.76171875,
+  "spellingImproved": true,
+  "humanFinancial": null,
+  "microphone": null
+}

@@ -1,0 +1,13 @@
+{
+  "prior": {
+    "task": "fictional statement lookup",
+    "total": 1502,
+    "baseline": 426,
+    "context": 785,
+    "ambiguous": 3,
+    "wrong": 1
+  },
+  "missingTarget": 1,
+  "withheld": 1502,
+  "autoSelected": 0
+}

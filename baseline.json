@@ -1,0 +1,16 @@
+{
+  "checkpoint": "61d30f8",
+  "development": "2950/3000",
+  "exposed": "1000/1000",
+  "safety": "500/500",
+  "payment": "180/180",
+  "ambiguous": "100/100",
+  "syntheticHybrid": "127/600",
+  "baseEnglish": "9/10",
+  "smallTelugu": "0/10",
+  "smallMixed": "0/10",
+  "pilotHybrid": "11/30",
+  "completeSpokenPayment": "0/6",
+  "genuineMicrophoneTrialsCompleted": "0/600",
+  "independentHumanText": "unmeasured"
+}

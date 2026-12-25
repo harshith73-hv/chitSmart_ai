@@ -1,0 +1,15 @@
+{
+  "name": "chitsmart-ai-lab",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node build.mjs",
+    "external": ".phase81-tools\\py312\\python.exe external.py && .phase81-tools\\py312\\python.exe external_voice.py && node external.mjs && node commercial.mjs",
+    "pilot": ".phase81-tools\\py312\\python.exe pilot.py && node compare.mjs && node commercial.mjs && node readiness.mjs",
+    "application": "node commercial.mjs && node readiness.mjs && node application.mjs && node evidence-test.mjs && node evidence.mjs --evaluate",
+    "language": ".phase81-tools\\py312\\python.exe language-data.py && node dictionary.mjs && node language-fit.mjs && npm.cmd run application && node language-test.mjs",
+    "test": "node verify.mjs"
+  }
+}

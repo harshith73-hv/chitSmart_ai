@@ -1,0 +1,7 @@
+# Optional human evaluation protocol
+
+1. Use fictional identities and payment amounts only. Get explicit consent for local capture, storage, review and retention. Do not upload clips. The browser stores saved audio in its local IndexedDB, separately per origin. Keep exports private. Agree on deletion arrangements before collecting anything.
+2. Reserve different speakers for development and final testing before capture. Record anonymous speaker codes, language, region if volunteered, device and quiet or noisy condition. Never reuse a final speaker for prompt tuning.
+3. In Voice, enable consent. Record one natural request per clip, up to 30 seconds. Include Telugu, English and code-switching, short and long pauses, ambiguous names, amount changes, cancellations, date references and payment versus payout. Ask speakers to paraphrase fictional scenarios in their own words.
+4. Write down exactly what was spoken before viewing decoder output. Separately annotate intended action, member, amount, method, group, date and which details require clarification. Have another reviewer resolve disputed labels. Do not save a decoder prediction as ground truth.
+5. Compare the same clip across decoders. Record missing or failed transcripts. Keep microphone, licensed prerecorded and generated audio in separate reports. Report speaker counts, word and character error rates, intent, complete fields, clarification, unsafe acceptance and latency by cohort. Never authorize a payment from speech alone.

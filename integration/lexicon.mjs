@@ -1,0 +1,32 @@
+export const lexicon=[
+ ['groups.filter','chit group|chit|chits|groups|pot','చిట్టీ|చిట్టీలు|గ్రూపు','chitti|chitthi|chitlu'],
+ ['members.statement','member|members|subscriber','సభ్యుడు|సభ్యులు|సభ్యుల','sabhyudu|sabhyulu'],
+ ['members.enroll','ticket|tickets|membership|subscription','టికెట్|టికెట్లు|సభ్యత్వం','tikketu|sabhyatvam'],
+ ['cycle.configure','installment|instalment|installments|contribution','వాయిదా|వాయిదాలు|చందా','vaayida|vayida|chanda'],
+ ['payment.receive','paid|gave|received|deposit|collected','చెల్లించారు|కట్టాడు|కట్టారు|ఇచ్చాడు|ఇచ్చింది','ichadu|icharu|kattadu|kattaru|kattindi','ichindu|kattindu'],
+ ['payment.partial','partial|portion|part payment','కొంత|పాక్షికం','kontha|paakshikam'],
+ ['payment.balances','pending|due|balance|outstanding|unpaid|owes','బకాయి|బాకీ|చెల్లించాలి|కట్టలేదు','baaki|bakayi|kattaledu|kattale|kattali','kattale'],
+ ['router.overdue_installments','overdue|late|past due','గడువు దాటిన|ఆలస్యం','gaduvu daatina|aalasyam'],
+ ['payment.history','receipt|history|receipts|transactions','రసీదు|రసీదులు|చరిత్ర','rasidu|rasidulu|charitra'],
+ ['payment.correct','correct|change|amend|instead','సరిచేయి|మార్చు','marchu|sarichey'],
+ ['payment.receive','cash|currency','నగదు|క్యాష్','nagadu|kyash'],
+ ['payment.receive','upi','యూపీఐ|యుపిఐ','upi'],
+ ['payment.receive','bank transfer|transfer','బ్యాంకు బదిలీ|బ్యాంక్','banku badili'],
+ ['prize.lift','lifting|auction|winner|won|lifted','వేలం|ఎత్తారు|గెలిచారు','velam|etharu|gelicharu'],
+ ['prize.payout','payout|disbursement|prize money','చెల్లించవలసిన మొత్తం|బహుమతి','ivvali|bahumati'],
+ ['reports.reconcile','reconcile|settle|tally|collection','లెక్కలు|వసూలు','lekkalu|vasool'],
+ ['router.open_reports','report|reports|summary','నివేదిక|నివేదికలు','nivedika|nivedikalu'],
+ ['contact.settings','reminder|reminders|notify','గుర్తు|గుర్తు చేయి','gurthu|gurtu'],
+ ['dialogue.cancel','cancel|stop|discard','రద్దు|వద్దు','vaddu|vaddhu|aapu'],
+ ['dialogue.clarify','not|no|never','కాదు|కాదూ|లేదు','kaadu|kadu|kaadhu|kadhu'],
+ ['payment.history','yesterday','నిన్న','ninna'],
+ ['router.today_collections','today','ఈరోజు','ivala|ee roju'],
+ ['router.monthly_collections','month|monthly','నెల|నెలకు','nela|nelaku'],
+ ['payment.receive','thousand','వేలు|వెయ్యి','velu|veyyi'],
+ ['groups.filter','lakh|lakhs','లక్ష|లక్షలు','laksha|lakshalu'],
+ ['groups.filter','crore|crores','కోటి|కోట్లు','koti|kotlu'],
+ ['payment.receive','payment|payments','చెల్లింపు|చెల్లింపులు|పేమెంట్','chellimpu|paymentu'],
+ ['payment.balances','balance|remaining','మిగిలిన|మిగులు','migilina|migulu']
+].map(([tool,en,te,roman,regional=''])=>({tool,en:en.split('|'),te:te.split('|'),roman:roman.split('|'),regional:regional.split('|').filter(Boolean)}))
+export const normalize=s=>s.normalize('NFC').toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu,' ').trim()
+export const phonetic=s=>normalize(s).replace(/([aeiou])\1+/g,'$1').replace(/([tdkg])h/g,'$1').replace(/w/g,'v')

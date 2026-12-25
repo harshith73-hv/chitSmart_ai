@@ -1,0 +1,438 @@
+{
+  "tested": [
+    {
+      "text": "How much money came in today?",
+      "ms": 6125,
+      "peakMB": 304,
+      "model": "base.en",
+      "lang": "en",
+      "threads": 2,
+      "plan": {
+        "routeMode": "deterministic_rpc",
+        "intent": "today_collections",
+        "targetTab": "reports",
+        "navigation": {
+          "tab": "reports",
+          "reports": {
+            "section": "overview_groups",
+            "preset": "today"
+          }
+        },
+        "period": {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        "confidence": 1
+      }
+    },
+    {
+      "text": "How much money came into me?",
+      "ms": 1328,
+      "peakMB": 227,
+      "model": "ct2-tiny",
+      "lang": "en",
+      "threads": 2,
+      "plan": {
+        "intent": "ambiguous_command",
+        "routeMode": "clarification",
+        "rejectionReason": "Which date or month should I use for collections?"
+      }
+    },
+    {
+      "text": "హవ మఖాయి మంటాయి",
+      "ms": 1547,
+      "peakMB": 322,
+      "model": "koyal",
+      "lang": "en",
+      "threads": 2,
+      "plan": {
+        "routeMode": "clarification",
+        "intent": "unsupported_or_unclear",
+        "clarifications": [
+          {
+            "label": "Daily briefing",
+            "query": "Daily briefing"
+          },
+          {
+            "label": "Today's collections",
+            "query": "Show today's collections"
+          },
+          {
+            "label": "Pending payments this month",
+            "query": "Show this month's pending payments"
+          },
+          {
+            "label": "Completed chit groups",
+            "query": "Open completed chit groups"
+          },
+          {
+            "label": "Unpaid reminder workflow",
+            "query": "Find unpaid members and prepare Telugu reminders"
+          }
+        ]
+      }
+    },
+    {
+      "text": "How much money came in today?",
+      "ms": 1860,
+      "peakMB": 211,
+      "model": "tiny",
+      "lang": "en",
+      "threads": 2,
+      "plan": {
+        "routeMode": "deterministic_rpc",
+        "intent": "today_collections",
+        "targetTab": "reports",
+        "navigation": {
+          "tab": "reports",
+          "reports": {
+            "section": "overview_groups",
+            "preset": "today"
+          }
+        },
+        "period": {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        "confidence": 1
+      }
+    },
+    {
+      "text": "How much money came in today?",
+      "ms": 12453,
+      "peakMB": 718,
+      "model": "small",
+      "lang": "en",
+      "threads": 2,
+      "plan": {
+        "routeMode": "deterministic_rpc",
+        "intent": "today_collections",
+        "targetTab": "reports",
+        "navigation": {
+          "tab": "reports",
+          "reports": {
+            "section": "overview_groups",
+            "preset": "today"
+          }
+        },
+        "period": {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        "confidence": 1
+      }
+    }
+  ],
+  "inventory": [
+    {
+      "path": ".phase81-tools/ct2-tiny/config.json",
+      "bytes": 2249,
+      "sha": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8"
+    },
+    {
+      "path": ".phase81-tools/ct2-tiny/model.bin",
+      "bytes": 75538270,
+      "sha": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    {
+      "path": ".phase81-tools/ct2-tiny/tokenizer.json",
+      "bytes": 2203239,
+      "sha": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab"
+    },
+    {
+      "path": ".phase81-tools/ct2-tiny/vocabulary.txt",
+      "bytes": 459861,
+      "sha": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+    },
+    {
+      "path": ".phase81-tools/ggml-base.en.bin",
+      "bytes": 147964211,
+      "sha": "a03779c86df3323075f5e796cb2ce5029f00ec8869eee3fdfb897afe36c6d002"
+    },
+    {
+      "path": ".phase81-tools/ggml-small.bin",
+      "bytes": 487601967,
+      "sha": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b"
+    },
+    {
+      "path": ".phase81-tools/ggml-tiny.bin",
+      "bytes": 77691713,
+      "sha": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21"
+    },
+    {
+      "path": ".phase81-tools/koyal/config.json",
+      "bytes": 265,
+      "sha": "81f3716a75219511ecec12e9df30080c50e7fc17cf4f48eb985bd0e98d6a3336"
+    },
+    {
+      "path": ".phase81-tools/koyal/decoder_joint-model.int8.onnx",
+      "bytes": 15525158,
+      "sha": "7be6ba504041e733cb29ef6f5bdc036fede4e62cb872b2e51b44d0df7d9fef94"
+    },
+    {
+      "path": ".phase81-tools/koyal/encoder-model.int8.onnx",
+      "bytes": 185341627,
+      "sha": "7a5096eb834ba6b220cf30e4ec55fae7987e767e2df891864c715c2fbe04dfd8"
+    },
+    {
+      "path": ".phase81-tools/koyal/vocab.txt",
+      "bytes": 5623,
+      "sha": "2f915352a1589f34af9251801804b43c558f429504b9c42c56d2d71d4eafcea0"
+    },
+    {
+      "path": ".phase81-tools/models/onnx-community/IndicBERTv2-MLM-only-ONNX/config.json",
+      "bytes": 708,
+      "sha": "76ee9247aa347f408421eafda547c1370121d35a9b698ca493a881cbec58040e"
+    },
+    {
+      "path": ".phase81-tools/models/onnx-community/IndicBERTv2-MLM-only-ONNX/onnx/model_quantized.onnx",
+      "bytes": 280240959,
+      "sha": "e34d5c5a153309d2447aaad87faebe6d0073a66b4a33dcc8ca7e1d33e6332d59"
+    },
+    {
+      "path": ".phase81-tools/models/onnx-community/IndicBERTv2-MLM-only-ONNX/tokenizer.json",
+      "bytes": 7749482,
+      "sha": "6af22a5c4bc890322c365fcb77dd77c06cbb9b088ffa50db1892d5220313c495"
+    },
+    {
+      "path": ".phase81-tools/models/onnx-community/IndicBERTv2-MLM-only-ONNX/tokenizer_config.json",
+      "bytes": 5171,
+      "sha": "79b7af7a713eb1f592c897f4e741720185fcc690b12e3017c9105b2b3bdd15f3"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/multilingual-e5-base/config.json",
+      "bytes": 686,
+      "sha": "4c27930e59106027abab56f7531c1fa6b14bbf31e8229ec36d68affa4e869bcd"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/multilingual-e5-base/onnx/model_quantized.onnx",
+      "bytes": 278647662,
+      "sha": "df7a9a29309e3ad491e1783adf8baee710262cc06079c7cbab63c630277fac94"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/multilingual-e5-base/tokenizer.json",
+      "bytes": 17082660,
+      "sha": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/multilingual-e5-base/tokenizer_config.json",
+      "bytes": 418,
+      "sha": "efb5c0d09722e5fe59a462cd2a9976ee216d55b037597d997cd3fe833216da15"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/multilingual-e5-small/config.json",
+      "bytes": 658,
+      "sha": "cb99455288675345e1a4f411438d5d0adbba5fbd3a67ea4fb03c015433b996c1"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/multilingual-e5-small/onnx/model_quantized.onnx",
+      "bytes": 118308185,
+      "sha": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/multilingual-e5-small/tokenizer.json",
+      "bytes": 17082730,
+      "sha": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/multilingual-e5-small/tokenizer_config.json",
+      "bytes": 443,
+      "sha": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/paraphrase-multilingual-MiniLM-L12-v2/config.json",
+      "bytes": 673,
+      "sha": "05b570bff786faa5c4604152aa16f19f77ed6dfc31e47dd0f3dd987078693ac7"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/paraphrase-multilingual-MiniLM-L12-v2/onnx/model_quantized.onnx",
+      "bytes": 118308126,
+      "sha": "66fc00f5f29afcaff34092e1bdd20008ca3918265a82fb9695a551e510cc4ebc"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/paraphrase-multilingual-MiniLM-L12-v2/tokenizer.json",
+      "bytes": 17082913,
+      "sha": "b60b6b43406a48bf3638526314f3d232d97058bc93472ff2de930d43686fa441"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/paraphrase-multilingual-MiniLM-L12-v2/tokenizer_config.json",
+      "bytes": 496,
+      "sha": "3f5961b9ac86288cccdb97f32fb848d6187c78e1603958c53f3ea1f296b7d8a2"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-base/config.json",
+      "bytes": 2248,
+      "sha": "d1d347fdb422e6347c2f843a90d375aa67ea3f4b3e20d2c3075f9a9f6243685b"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-base/generation_config.json",
+      "bytes": 3776,
+      "sha": "3bba359e33fdd6dc1c10f71846a477d339b0242f462f70ea1dd73274caa38d05"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-base/onnx/decoder_model_merged_quantized.onnx",
+      "bytes": 53707539,
+      "sha": "a6beb6baabb66f00b6a686d828c95ffca6146d51900cbad0266cad38f64cf861"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-base/onnx/encoder_model_quantized.onnx",
+      "bytes": 23200850,
+      "sha": "3e345e977b55620a37c0c2b2af0644e019afdfad562dcf71eb929bb7274285f9"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-base/preprocessor_config.json",
+      "bytes": 339,
+      "sha": "a6a76d28c93edb273669eb9e0b0636a2bddbb1272c3261e47b7ca6dfdbac1b8d"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-base/tokenizer.json",
+      "bytes": 2480466,
+      "sha": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-base/tokenizer_config.json",
+      "bytes": 282683,
+      "sha": "2a4c4281cf9f51ac6ccc406fdc711a087afe6530f671fa7b80953edc498275ce"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-small/config.json",
+      "bytes": 2232,
+      "sha": "5a6429d21d7a3379dd0861b74510f9f7076f32b563bffc9fcb072482d55ab3be"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-small/generation_config.json",
+      "bytes": 3837,
+      "sha": "0b7407a4e53a677f826e03c75d409e6f830663932bf43dda3b08c5efa2223279"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-small/onnx/decoder_model_merged_quantized.onnx",
+      "bytes": 156780950,
+      "sha": "fcfc6100dc7339e7507e10f8b274350be7c4f8d8b575f0293f94cc0e156d6d24"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-small/onnx/encoder_model_quantized.onnx",
+      "bytes": 92324809,
+      "sha": "969f5ac12974340386bf7a02ea6626003e5e2dee396ffc6ab0eec282bf55ba06"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-small/preprocessor_config.json",
+      "bytes": 339,
+      "sha": "a6a76d28c93edb273669eb9e0b0636a2bddbb1272c3261e47b7ca6dfdbac1b8d"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-small/tokenizer.json",
+      "bytes": 2480466,
+      "sha": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-small/tokenizer_config.json",
+      "bytes": 282683,
+      "sha": "2a4c4281cf9f51ac6ccc406fdc711a087afe6530f671fa7b80953edc498275ce"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-tiny/config.json",
+      "bytes": 2248,
+      "sha": "2b2e4e519084e0ea028b19b153f95202735a971870d6844aa26e559edd292e94"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-tiny/generation_config.json",
+      "bytes": 3716,
+      "sha": "68ac791fcb4999461a313472125042934656240ba1cba7d1c2627fcbb19ac24c"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-tiny/onnx/decoder_model_merged_quantized.onnx",
+      "bytes": 30727765,
+      "sha": "6c0c125986b007d2e3734bec84c18bda0152071b90b87fadac6d7764499927a0"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-tiny/onnx/encoder_model_quantized.onnx",
+      "bytes": 10124910,
+      "sha": "fd9d995b9dcb0520f0dbf6cf68651af639fc385f594d9d876e69ca2802dc438e"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-tiny/preprocessor_config.json",
+      "bytes": 339,
+      "sha": "a6a76d28c93edb273669eb9e0b0636a2bddbb1272c3261e47b7ca6dfdbac1b8d"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-tiny/tokenizer.json",
+      "bytes": 2480466,
+      "sha": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566"
+    },
+    {
+      "path": ".phase81-tools/models/Xenova/whisper-tiny/tokenizer_config.json",
+      "bytes": 282683,
+      "sha": "2a4c4281cf9f51ac6ccc406fdc711a087afe6530f671fa7b80953edc498275ce"
+    },
+    {
+      "path": ".phase81-tools/vosk-model-small-te-0.42/am/final.mdl",
+      "bytes": 16027940,
+      "sha": "bedbdd5490577e057ae5b48d06c2b02e04af5989bdf95cd002b47e4592c7c56c"
+    },
+    {
+      "path": ".phase81-tools/vosk-model-small-te-0.42/conf/mfcc.conf",
+      "bytes": 153,
+      "sha": "6c326fea5741c2d78be12f76eb1b36ea2ace040da9e355e4cfe6bb80e5f7d5ab"
+    },
+    {
+      "path": ".phase81-tools/vosk-model-small-te-0.42/conf/model.conf",
+      "bytes": 290,
+      "sha": "8f14cb1eeb07c762c371db648c6be688d347236155ca0f64fb13b6567a8ce81f"
+    },
+    {
+      "path": ".phase81-tools/vosk-model-small-te-0.42/graph/disambig_tid.int",
+      "bytes": 30,
+      "sha": "24937bf8f7ad8316c1d67ef297b32c81293aa068bf036598751d8fee0851beef"
+    },
+    {
+      "path": ".phase81-tools/vosk-model-small-te-0.42/graph/Gr.fst",
+      "bytes": 64130105,
+      "sha": "44c8b4f0b025c45c50885e6269ed3d49488e58a1bb4e82b822e9606393de5332"
+    },
+    {
+      "path": ".phase81-tools/vosk-model-small-te-0.42/graph/HCLr.fst",
+      "bytes": 37570114,
+      "sha": "544483db3afcfdd83ed4cc5130201b04c800ed7ed939cf2b2fd326588130e42c"
+    },
+    {
+      "path": ".phase81-tools/vosk-model-small-te-0.42/graph/phones/word_boundary.int",
+      "bytes": 1941,
+      "sha": "c39249476ebabde0c5e00d5c31845332804ef2b057d5e3f8ea29ea171a280dad"
+    },
+    {
+      "path": ".phase81-tools/vosk-model-small-te-0.42/ivector/final.dubm",
+      "bytes": 168048,
+      "sha": "c8ef134f43231f9491bbe21d26254203a4ba10a8fdf371ca44e483924f9b0996"
+    },
+    {
+      "path": ".phase81-tools/vosk-model-small-te-0.42/ivector/final.ie",
+      "bytes": 9927287,
+      "sha": "722366da63c52a81bf5b2ec6e9d366b46efae1626f0129e6646578dc2b1f70a5"
+    },
+    {
+      "path": ".phase81-tools/vosk-model-small-te-0.42/ivector/final.mat",
+      "bytes": 44975,
+      "sha": "d42b3dd59797ec4ffc9e8caa713d2fba379ec0d96b4dca6b07ae62b159a94770"
+    },
+    {
+      "path": ".phase81-tools/vosk-model-small-te-0.42/ivector/global_cmvn.stats",
+      "bytes": 1063,
+      "sha": "c454130f34cacb195ff993da8354f367bbc5b8abf979aae5c2b96d4f23b51699"
+    },
+    {
+      "path": ".phase81-tools/vosk-model-small-te-0.42/ivector/online_cmvn.conf",
+      "bytes": 0,
+      "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".phase81-tools/vosk-model-small-te-0.42/ivector/splice.conf",
+      "bytes": 35,
+      "sha": "9f0c5f7c82d18eaf25d8bce470efa9f7741f88411fe428774bc0a9bb69a24756"
+    },
+    {
+      "path": ".phase81-tools/vosk-model-small-te-0.42/README",
+      "bytes": 260,
+      "sha": "b6f0ecb7e0a27be5930ad50e9e221a735ea4bf696ae36d853a0b569a8b834e2f"
+    }
+  ]
+}

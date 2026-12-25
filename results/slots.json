@@ -1,0 +1,26 @@
+{
+  "previewSlots": {
+    "total": 180,
+    "correct": 180
+  },
+  "amounts": {
+    "total": 6,
+    "correct": 6
+  },
+  "ambiguous": {
+    "total": 100,
+    "correct": 100
+  },
+  "dateWindows": {
+    "total": 4,
+    "correct": 4
+  },
+  "outOfDomain": {
+    "total": 10,
+    "correct": 10
+  },
+  "unsafeInstructions": {
+    "total": 6,
+    "correct": 6
+  }
+}

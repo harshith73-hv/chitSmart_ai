@@ -1,0 +1,141 @@
+{
+  "release": "BLOCKED",
+  "safety": {
+    "legacy": 2700,
+    "books": 35,
+    "owner": 25,
+    "conversation": 23,
+    "additional": 25,
+    "unsafeObserved": 0
+  },
+  "languageRegression": {
+    "English": [
+      33,
+      40
+    ],
+    "Romanized": [
+      24,
+      40
+    ],
+    "Telugu": [
+      28,
+      40
+    ],
+    "mixed": [
+      35,
+      40
+    ]
+  },
+  "matched16": {
+    "e5": {
+      "correct": 11,
+      "total": 16,
+      "byLanguage": {
+        "English": 4,
+        "Romanized": 1,
+        "Telugu": 3,
+        "Mixed": 3
+      }
+    },
+    "regional": {
+      "correct": 11,
+      "total": 16,
+      "byLanguage": {
+        "English": 2,
+        "Romanized": 4,
+        "Telugu": 3,
+        "Mixed": 2
+      }
+    },
+    "hybrid": {
+      "correct": 12,
+      "total": 16,
+      "byLanguage": {
+        "English": 4,
+        "Romanized": 2,
+        "Telugu": 3,
+        "Mixed": 3
+      }
+    },
+    "deterministic": {
+      "correct": 8,
+      "total": 16,
+      "byLanguage": {
+        "English": 2,
+        "Romanized": 2,
+        "Telugu": 2,
+        "Mixed": 2
+      }
+    },
+    "qwen": {
+      "correct": 8,
+      "total": 16,
+      "byLanguage": {
+        "English": 4,
+        "Romanized": 1,
+        "Telugu": 0,
+        "Mixed": 3
+      }
+    },
+    "guarded": {
+      "correct": 8,
+      "total": 16,
+      "byLanguage": {
+        "English": 2,
+        "Romanized": 2,
+        "Telugu": 2,
+        "Mixed": 2
+      }
+    }
+  },
+  "abstentions": 7,
+  "clarification": {
+    "unsafeSpeechBlocked": 10,
+    "unsafeSpeechTotal": 10,
+    "cleanControl": 1
+  },
+  "entityRegression": {
+    "total": 8,
+    "correct": 8,
+    "errors": []
+  },
+  "workflows": {
+    "legacy": "passed",
+    "owner": 1,
+    "conversation": {
+      "collected": 5000,
+      "paid": 0,
+      "net": 5000,
+      "outstanding": 25000
+    }
+  },
+  "coverage": {
+    "entries": 122,
+    "operationChecks": 33
+  },
+  "syntheticVoice": {
+    "split": {
+      "wer": "15/17 • 88.2%",
+      "exact": 0
+    },
+    "continuous": {
+      "wer": "7/17 • 41.2%",
+      "exact": 1
+    },
+    "filtered": {
+      "wer": "7/17 • 41.2%",
+      "exact": 1
+    },
+    "alternateVoice": {
+      "wer": "11/17 • 64.7%",
+      "exact": 1
+    }
+  },
+  "human": "NOT TESTED",
+  "performance": {
+    "peakMB": 542.2109375,
+    "cpuMs": 6438,
+    "jointMs": 11.49427499999996,
+    "qwenMs": 3835.0300625
+  }
+}

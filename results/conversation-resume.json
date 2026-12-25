@@ -1,0 +1,74 @@
+{
+  "development": {
+    "hash": "c33bb10e1670ad785148f5efbb01054333c32ac3b8f74364fb89057264cd4a99",
+    "total": 3000,
+    "hits": [
+      700,
+      750,
+      750,
+      750
+    ],
+    "correct": 2950,
+    "elapsedMs": 1085.1088,
+    "cpuMs": 1140,
+    "rss": 227012608
+  },
+  "safety": 500,
+  "unsafe": 0,
+  "frozen": {
+    "hash": "490e9c60322a7e4a774937092c34e1853a88f78257491daafa1a69d3cf6d6fbf",
+    "total": 1000,
+    "hits": [
+      250,
+      250,
+      250,
+      250
+    ],
+    "correct": 1000,
+    "elapsedMs": 346.9231,
+    "cpuMs": 406,
+    "rss": 288702464
+  },
+  "modelSubset": {
+    "hash": "97a6827611112296e30106e0ee675afc2f176b2219f605007de7021da3bbbc3b",
+    "total": 100,
+    "hits": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "correct": 100,
+    "elapsedMs": 26.65229999999997,
+    "cpuMs": 16,
+    "rss": 294199296
+  },
+  "nearest2": {
+    "hash": "490e9c60322a7e4a774937092c34e1853a88f78257491daafa1a69d3cf6d6fbf",
+    "total": 1000,
+    "hits": [
+      106,
+      102,
+      137,
+      85
+    ],
+    "correct": 430,
+    "elapsedMs": 34.34010000000012,
+    "cpuMs": 31,
+    "rss": 295710720
+  },
+  "nearest3": {
+    "hash": "490e9c60322a7e4a774937092c34e1853a88f78257491daafa1a69d3cf6d6fbf",
+    "total": 1000,
+    "hits": [
+      113,
+      112,
+      140,
+      67
+    ],
+    "correct": 432,
+    "elapsedMs": 46.78509999999983,
+    "cpuMs": 78,
+    "rss": 296251392
+  }
+}

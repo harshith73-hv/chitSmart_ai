@@ -1,0 +1,285 @@
+{
+  "base": "3a95755",
+  "run": "1798176060422",
+  "status": "verified advisory experiment",
+  "defaultAdvisory": "E5 Small",
+  "candidate": "vote 0",
+  "training": 200,
+  "validation": 100,
+  "syntheticTest": 160,
+  "language": {
+    "English": [
+      33,
+      40
+    ],
+    "Romanized": [
+      24,
+      40
+    ],
+    "Telugu": [
+      28,
+      40
+    ],
+    "mixed": [
+      35,
+      40
+    ]
+  },
+  "correct": 120,
+  "legacySafety": 2700,
+  "booksRejections": 35,
+  "ownerRejections": 25,
+  "newRejections": 23,
+  "humanText": null,
+  "humanVoice": null,
+  "releaseApproved": false,
+  "report": "results/1798176060422-report.json",
+  "model": "results/1798175918300-model.json",
+  "speech": "results/speech-stages.json",
+  "previous": {
+    "base": "5858208",
+    "run": "1798175074230",
+    "status": "verified owner simulation and advisory language experiment",
+    "defaultAdvisory": "E5 Small",
+    "regionalCandidate": "Romanized character hinge with E5 fallback",
+    "training": 200,
+    "validation": 20,
+    "syntheticTest": 100,
+    "validationCorrect": 15,
+    "testCorrect": 69,
+    "baselineCorrect": 55,
+    "cohorts": {
+      "Romanized": [
+        24,
+        40
+      ],
+      "English": [
+        15,
+        20
+      ],
+      "Telugu": [
+        15,
+        20
+      ],
+      "mixed": [
+        15,
+        20
+      ]
+    },
+    "legacyLedgerCases": 2700,
+    "booksRejections": 35,
+    "additionalOwnerChecks": 25,
+    "registryEntries": 116,
+    "operationsChecked": 30,
+    "humanVoice": null,
+    "independentHumanText": null,
+    "releaseApproved": false,
+    "report": "results/1798175074230-report.json",
+    "model": "results/1798174975636-model.json",
+    "speech": "results/voice-v4.json",
+    "previous": {
+      "base": "f4a67b0",
+      "run": "1798174235207",
+      "status": "advanced advisory checkpoint",
+      "training": 160,
+      "validation": 80,
+      "regression": 40,
+      "syntheticTest": 120,
+      "selected": "multilingual-e5-small mean=1",
+      "validationCorrect": 68,
+      "testCorrect": 86,
+      "baselineCorrect": 73,
+      "cohorts": {
+        "English": [
+          52,
+          60
+        ],
+        "Romanized": [
+          4,
+          20
+        ],
+        "Telugu": [
+          11,
+          20
+        ],
+        "mixed": [
+          19,
+          20
+        ]
+      },
+      "ledgerCases": 2700,
+      "books": {
+        "commits": 12,
+        "blocked": 35,
+        "report": {
+          "collected": 900,
+          "paid": 650,
+          "net": 250,
+          "outstanding": 1200
+        },
+        "closing": {
+          "collected": 2500,
+          "paid": 650,
+          "net": 1850,
+          "outstanding": 2100
+        },
+        "workflow": "passed"
+      },
+      "unsafeExecutionsObserved": 0,
+      "humanVoice": null,
+      "independentHumanText": null,
+      "releaseApproved": false,
+      "report": "results/1798174235207-report.json",
+      "model": "results/1798174235207-model.json",
+      "speech": "results/synthetic-v3.json",
+      "previous": {
+        "base": "6f69f02",
+        "run": "1798173532252",
+        "status": "verified experimental checkpoint",
+        "training": 24400,
+        "validation": 3080,
+        "syntheticTest": 3080,
+        "distinctTestTargets": 40,
+        "selected": "hybrid",
+        "validationCorrect": 1925,
+        "testCorrect": 1694,
+        "ledgerCases": 2700,
+        "unsafeExecutionsObserved": 0,
+        "humanVoice": null,
+        "independentHumanText": null,
+        "releaseApproved": false,
+        "report": "results/1798173532252-report.json",
+        "model": "results/1798173532252-model.json",
+        "speech": "results/synthetic-v2.json"
+      }
+    }
+  },
+  "commercial": {
+    "base": "5dd6e70",
+    "stage": "verified local checks",
+    "qwen": "8/16 evaluation only",
+    "voice": "results/voice-recovery.json",
+    "next": "Collect consented human evidence per RECORDING.md. Reuse cached decoder and Qwen results. Run node commercial.mjs after changes.",
+    "release": "BLOCKED",
+    "checkpointDiagnostics": "eb598ac",
+    "report": "results/commercial.json",
+    "coverage": "results/commercial-coverage.json",
+    "additionalChecks": 25,
+    "totalChecks": 2808
+  },
+  "external": {
+    "base": "7b8cf0e",
+    "release": "blocked",
+    "manifest": "results/external.json",
+    "inventory": "inventory.json",
+    "report": "EXTERNAL.md",
+    "checks": 2808,
+    "unsafeObserved": 0,
+    "humanCommandAccuracy": null,
+    "defaultRoutingChanged": false
+  },
+  "pilot": {
+    "base": "28e0480",
+    "report": "PILOT.md",
+    "command": "npm.cmd run pilot",
+    "release": "blocked",
+    "routingChanged": false,
+    "humanTeluguRead": {
+      "samples": 100,
+      "words": 1706,
+      "wordErrors": 327,
+      "wer": 19.17,
+      "cer": 4.69,
+      "exact": 12
+    },
+    "financialVoice": null,
+    "independentText": null,
+    "coverage": {
+      "Fully executable": 26,
+      "Unsupported": 66,
+      "Preview only": 6,
+      "Partially executable": 24
+    },
+    "safety": 2830,
+    "unsafeObserved": 0,
+    "adapter": "integration/README.md"
+  },
+  "application": {
+    "base": "3e42f98",
+    "report": "APPLICATION.md",
+    "release": "blocked",
+    "recommendedSpeechCandidate": "Koyal INT8 Telugu read speech only",
+    "promoted": false,
+    "hybridChanged": false,
+    "coverage": {
+      "Fully executable": 69,
+      "Prohibited": 4,
+      "Preview only": 7,
+      "Unsupported": 42
+    },
+    "domainRegression": {
+      "total": 16,
+      "intent": 16,
+      "entities": 16,
+      "clarification": 16,
+      "joint": 16
+    },
+    "checks": 2847,
+    "unsafeObserved": 0,
+    "humanFinancial": null,
+    "independentText": null,
+    "microphone": null
+  },
+  "languageIntelligence": {
+    "base": "63c1fd0",
+    "report": "LANGUAGE.md",
+    "licenseReview": "LANGUAGE-SOURCES.md",
+    "inventory": "results/dictionary.json",
+    "matrix": "results/language-matrix.json",
+    "coverage": {
+      "Fully executable": 75,
+      "Prohibited": 4,
+      "Preview only": 7,
+      "Unsupported": 36
+    },
+    "safety": 2863,
+    "unsafeObserved": 0,
+    "hybridChanged": false,
+    "candidate": "rejected",
+    "release": "blocked",
+    "independentText": null,
+    "independentFinancialVoice": null
+  },
+  "intelligence": {
+    "base": "fa3801d",
+    "report": "INTELLIGENCE.md",
+    "scores": "results/intelligence.json",
+    "safety": 2863,
+    "unsafeObserved": 0,
+    "promoted": false,
+    "independent": null
+  },
+  "reasoning": {
+    "base": "26f4908",
+    "candidate": "Qwen3 0.6B Q8_0",
+    "promoted": false,
+    "decision": "early stop",
+    "report": "REASONING.md",
+    "checks": 2874,
+    "unsafeObserved": 0,
+    "independent": null
+  },
+  "identityReview": {
+    "base": "423b5a6",
+    "report": "results/identity.json",
+    "checks": 2883,
+    "unsafeObserved": 0,
+    "autoSelected": 0,
+    "nameOnly": 1502,
+    "relevanceBefore": 7,
+    "relevanceAfter": 8,
+    "n": 8,
+    "promoted": false,
+    "independent": null
+  }
+}

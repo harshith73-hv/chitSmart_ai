@@ -1,0 +1,38 @@
+{
+  "coverage": {
+    "Fully executable": 69,
+    "Prohibited": 4,
+    "Preview only": 7,
+    "Unsupported": 42
+  },
+  "legitimate": 118,
+  "prior": 2830,
+  "extra": [
+    "silent audio",
+    "poor confidence",
+    "conflict",
+    "payment vs payout",
+    "invalid number",
+    "ambiguous method",
+    "name",
+    "method",
+    "amount",
+    "wrong ticket",
+    "after cancellation",
+    "expired",
+    "interrupted",
+    "replayed",
+    "duplicate",
+    "atomic batch rollback",
+    "installment change after second ticket paid"
+  ],
+  "total": 2847,
+  "unsafeObserved": 0,
+  "domain": {
+    "total": 16,
+    "intent": 16,
+    "entities": 16,
+    "clarification": 16,
+    "joint": 16
+  }
+}
